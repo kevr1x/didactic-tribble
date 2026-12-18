@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Расписание</title>
+    <title>Р Р°СЃРїРёСЃР°РЅРёРµ</title>
     <meta name="theme-color" content="#09090b">
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="icon.png">
@@ -96,8 +96,8 @@
       pointer-events: none;
       z-index: 1;
       will-change: transform;
-      /* Имитация «жидкого стекла» без backdrop-filter:
-         верхний блик-радиант + диагональный градиент + плотный inset-стек */
+      /* РРјРёС‚Р°С†РёСЏ В«Р¶РёРґРєРѕРіРѕ СЃС‚РµРєР»Р°В» Р±РµР· backdrop-filter:
+         РІРµСЂС…РЅРёР№ Р±Р»РёРє-СЂР°РґРёР°РЅС‚ + РґРёР°РіРѕРЅР°Р»СЊРЅС‹Р№ РіСЂР°РґРёРµРЅС‚ + РїР»РѕС‚РЅС‹Р№ inset-СЃС‚РµРє */
       background:
         radial-gradient(circle at 28% 18%, rgba(255, 255, 255, 0.28), transparent 55%),
         linear-gradient(160deg,
@@ -251,29 +251,29 @@
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start selection:bg-white/20">
 
-    <!-- Компактный мобильный контейнер -->
+    <!-- РљРѕРјРїР°РєС‚РЅС‹Р№ РјРѕР±РёР»СЊРЅС‹Р№ РєРѕРЅС‚РµР№РЅРµСЂ -->
     <div class="w-full max-w-sm min-h-screen flex flex-col px-3.5 pt-3 pb-6 relative" style="padding-top: max(12px, env(safe-area-inset-top));">
 
-        <!-- Компактная шапка -->
+        <!-- РљРѕРјРїР°РєС‚РЅР°СЏ С€Р°РїРєР° -->
         <header class="flex items-center justify-between mb-3 bg-surface border border-borderSubtle rounded-xl px-3.5 py-2.5">
             <div class="flex items-baseline gap-2.5">
                 <div id="header-clock" class="font-mono text-lg font-bold tracking-tight text-white">
                     12:00:00
                 </div>
-                <span class="text-zinc-600 text-xs">•</span>
+                <span class="text-zinc-600 text-xs">вЂў</span>
                 <div class="flex items-center gap-1.5 text-xs">
-                    <span id="header-day" class="font-semibold text-zinc-200">Понедельник</span>
-                    <span id="header-date" class="text-zinc-500">15 дек</span>
+                    <span id="header-day" class="font-semibold text-zinc-200">РџРѕРЅРµРґРµР»СЊРЅРёРє</span>
+                    <span id="header-date" class="text-zinc-500">15 РґРµРє</span>
                 </div>
             </div>
 
             <div style="display:flex;gap:8px">
-                <button id="open-game-btn" aria-label="Меню игр" class="p-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 active:scale-95 transition border border-borderSubtle text-zinc-400 hover:text-zinc-200">
+                <button id="open-game-btn" aria-label="РњРµРЅСЋ РёРіСЂ" class="p-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 active:scale-95 transition border border-borderSubtle text-zinc-400 hover:text-zinc-200">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="15" cy="13" r="1"/><circle cx="18" cy="11" r="1"/><path d="M17.3 5H6.7a4 4 0 0 0-3.9 3.1l-1.5 7A3 3 0 0 0 4.2 19c.9 0 1.7-.5 2.1-1.2L7.5 16h9l1.2 1.8c.4.7 1.2 1.2 2.1 1.2a3 3 0 0 0 2.9-3.9l-1.5-7A4 4 0 0 0 17.3 5z"/>
                     </svg>
                 </button>
-                <button id="open-test-btn" aria-label="Тест времени" class="p-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 active:scale-95 transition border border-borderSubtle text-zinc-400 hover:text-zinc-200">
+                <button id="open-test-btn" aria-label="РўРµСЃС‚ РІСЂРµРјРµРЅРё" class="p-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 active:scale-95 transition border border-borderSubtle text-zinc-400 hover:text-zinc-200">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
                 </svg>
@@ -281,50 +281,50 @@
             </div>
         </header>
 
-        <!-- Плашка активного тестового режима -->
+        <!-- РџР»Р°С€РєР° Р°РєС‚РёРІРЅРѕРіРѕ С‚РµСЃС‚РѕРІРѕРіРѕ СЂРµР¶РёРјР° -->
         <div id="test-mode-banner" class="hidden mb-3 bg-white/10 border border-white/25 rounded-xl px-3 py-2 flex items-center justify-between">
             <div class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-zinc-200 animate-ping"></span>
-                <span class="text-[11px] font-medium text-zinc-200">Симуляция времени</span>
+                <span class="text-[11px] font-medium text-zinc-200">РЎРёРјСѓР»СЏС†РёСЏ РІСЂРµРјРµРЅРё</span>
             </div>
             <button id="reset-time-btn" class="text-[11px] font-semibold text-zinc-200 hover:text-white underline underline-offset-2 transition">
-                Сбросить
+                РЎР±СЂРѕСЃРёС‚СЊ
             </button>
         </div>
 
-        <!-- Главная карточка статуса и таймера -->
+        <!-- Р“Р»Р°РІРЅР°СЏ РєР°СЂС‚РѕС‡РєР° СЃС‚Р°С‚СѓСЃР° Рё С‚Р°Р№РјРµСЂР° -->
         <main id="status-card" class="bg-surface border border-borderSubtle rounded-2xl p-4 mb-4 transition-colors duration-200">
-            <!-- Верхняя строка статуса -->
+            <!-- Р’РµСЂС…РЅСЏСЏ СЃС‚СЂРѕРєР° СЃС‚Р°С‚СѓСЃР° -->
             <div class="flex items-center justify-between mb-2.5">
                 <div id="status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                     <span id="status-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse-dot"></span>
-                    <span id="status-text">ИДЁТ УРОК</span>
+                    <span id="status-text">РР”РЃРў РЈР РћРљ</span>
                 </div>
                 <span id="lesson-number-badge" class="text-[11px] font-mono font-medium px-2 py-0.5 rounded-md bg-surfaceAlt text-zinc-400 border border-borderSubtle">
-                    1-й урок
+                    1-Р№ СѓСЂРѕРє
                 </span>
             </div>
 
-            <!-- Текущий предмет + дата (число и месяц) -->
+            <!-- РўРµРєСѓС‰РёР№ РїСЂРµРґРјРµС‚ + РґР°С‚Р° (С‡РёСЃР»Рѕ Рё РјРµСЃСЏС†) -->
             <div class="mb-3">
                 <div class="flex items-baseline justify-between gap-2">
                     <h1 id="main-title" class="text-xl font-bold text-white leading-snug tracking-tight min-w-0 truncate">
-                        Разговоры о важном
+                        Р Р°Р·РіРѕРІРѕСЂС‹ Рѕ РІР°Р¶РЅРѕРј
                     </h1>
-                    <span id="main-subject-date" class="subj-date-pill">15 дек</span>
+                    <span id="main-subject-date" class="subj-date-pill">15 РґРµРє</span>
                 </div>
                 <p id="sub-time-info" class="text-xs text-zinc-400 mt-0.5 flex items-center gap-1.5" style="flex-wrap:wrap;">
-                    <span>13:00 — 13:40</span>
-                    <span class="text-zinc-600">•</span>
-                    <span class="text-zinc-300 font-medium">Конец в 13:40</span>
+                    <span>13:00 вЂ” 13:40</span>
+                    <span class="text-zinc-600">вЂў</span>
+                    <span class="text-zinc-300 font-medium">РљРѕРЅРµС† РІ 13:40</span>
                 </p>
             </div>
 
-            <!-- Компактный блок обратного отсчёта -->
+            <!-- РљРѕРјРїР°РєС‚РЅС‹Р№ Р±Р»РѕРє РѕР±СЂР°С‚РЅРѕРіРѕ РѕС‚СЃС‡С‘С‚Р° -->
             <div id="timer-container" class="bg-bgMain border border-borderSubtle rounded-xl p-3 mb-3">
                 <div class="flex items-baseline justify-between mb-1">
                     <span id="timer-label" class="text-[11px] font-medium text-zinc-400">
-                        До конца урока
+                        Р”Рѕ РєРѕРЅС†Р° СѓСЂРѕРєР°
                     </span>
                     <span id="progress-percent" class="text-[11px] font-mono font-semibold text-zinc-200">0%</span>
                 </div>
@@ -333,7 +333,7 @@
                     39:59
                 </div>
 
-                <!-- Тонкий прогресс-бар -->
+                <!-- РўРѕРЅРєРёР№ РїСЂРѕРіСЂРµСЃСЃ-Р±Р°СЂ -->
                 <div id="progress-wrapper" class="mt-2.5">
                     <div class="w-full h-1.5 bg-zinc-800 rounded-full overflow-hidden">
                         <div id="progress-bar" class="h-full rounded-full bg-zinc-200 transition-transform duration-500 ease-out" style="width:100%;transform:scaleX(0);transform-origin:left;"></div>
@@ -345,17 +345,17 @@
                 </div>
             </div>
 
-            <!-- Компактный блок СЛЕДУЮЩИЙ УРОК -->
+            <!-- РљРѕРјРїР°РєС‚РЅС‹Р№ Р±Р»РѕРє РЎР›Р•Р”РЈР®Р©РР™ РЈР РћРљ -->
             <div id="next-lesson-box" class="bg-surfaceAlt border border-borderSubtle rounded-xl px-3 py-2.5 flex items-center justify-between">
                 <div class="min-w-0 pr-2">
                     <div id="next-lesson-header" class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                        Далее • 2-й урок
+                        Р”Р°Р»РµРµ вЂў 2-Р№ СѓСЂРѕРє
                     </div>
                     <div class="flex items-center gap-2 mt-0.5 min-w-0">
                         <span id="next-lesson-name" class="text-sm font-semibold text-zinc-100 truncate">
-                            История
+                            РСЃС‚РѕСЂРёСЏ
                         </span>
-                        <span id="next-lesson-date" class="subj-date-pill">15 дек</span>
+                        <span id="next-lesson-date" class="subj-date-pill">15 РґРµРє</span>
                     </div>
                 </div>
                 <div id="next-lesson-time" class="shrink-0">
@@ -366,57 +366,57 @@
             </div>
         </main>
 
-        <!-- Секция расписания на неделю -->
+        <!-- РЎРµРєС†РёСЏ СЂР°СЃРїРёСЃР°РЅРёСЏ РЅР° РЅРµРґРµР»СЋ -->
         <section class="flex-1 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-2 px-0.5">
                 <div class="flex flex-col items-start justify-center shrink-0" style="width:82px;min-height:40px;">
-                    <h2 class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 leading-none">Расписание</h2>
+                    <h2 class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 leading-none">Р Р°СЃРїРёСЃР°РЅРёРµ</h2>
                     <button
                         id="jump-today-btn"
                         type="button"
                         class="mt-1 text-[11px] font-semibold text-zinc-200 hover:text-zinc-200 transition"
                         style="visibility:hidden;pointer-events:none;white-space:nowrap;"
-                    >↩ К сегодня</button>
+                    >в†© Рљ СЃРµРіРѕРґРЅСЏ</button>
                 </div>
 
                 <div class="flex items-center gap-1.5 min-w-0 flex-1 justify-center">
                     <button
                         type="button"
                         id="prev-week-btn"
-                        aria-label="Предыдущая неделя"
+                        aria-label="РџСЂРµРґС‹РґСѓС‰Р°СЏ РЅРµРґРµР»СЏ"
                         class="rounded-xl bg-surface hover:bg-surfaceAlt border border-borderSubtle text-zinc-200 active:scale-95 transition font-bold flex items-center justify-center shrink-0"
                         style="width:40px;height:40px;font-size:18px;line-height:1;"
-                    >‹</button>
+                    >вЂ№</button>
 
                     <span id="week-range-label" class="text-center min-w-0 flex-1 px-1"></span>
 
                     <button
                         type="button"
                         id="next-week-btn"
-                        aria-label="Следующая неделя"
+                        aria-label="РЎР»РµРґСѓСЋС‰Р°СЏ РЅРµРґРµР»СЏ"
                         class="rounded-xl bg-surface hover:bg-surfaceAlt border border-borderSubtle text-zinc-200 active:scale-95 transition font-bold flex items-center justify-center shrink-0"
                         style="width:40px;height:40px;font-size:18px;line-height:1;"
-                    >›</button>
+                    >вЂє</button>
                 </div>
             </div>
 
-            <!-- Вкладки дней недели (Пн–Пт) -->
+            <!-- Р’РєР»Р°РґРєРё РґРЅРµР№ РЅРµРґРµР»Рё (РџРЅвЂ“РџС‚) -->
             <div id="day-tabs" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;align-items:center" class="bg-surface p-1 rounded-xl border border-borderSubtle mb-3">
             </div>
 
-            <!-- Список уроков -->
+            <!-- РЎРїРёСЃРѕРє СѓСЂРѕРєРѕРІ -->
             <div id="lessons-list" class="space-y-1.5 pb-4">
             </div>
         </section>
 
     </div>
 
-    <!-- Модальное окно домашнего задания -->
+    <!-- РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ РґРѕРјР°С€РЅРµРіРѕ Р·Р°РґР°РЅРёСЏ -->
     <div id="hw-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-end sm:items-center justify-center p-3.5">
         <div class="bg-surface border border-borderSubtle w-full max-w-sm rounded-2xl p-4 shadow-2xl">
             <div class="flex items-center justify-between mb-2">
                 <div>
-                    <h3 id="hw-modal-title" class="text-sm font-bold text-white">Домашнее задание</h3>
+                    <h3 id="hw-modal-title" class="text-sm font-bold text-white">Р”РѕРјР°С€РЅРµРµ Р·Р°РґР°РЅРёРµ</h3>
                     <p id="hw-modal-sub" class="text-[11px] text-zinc-400"></p>
                 </div>
                 <button type="button" id="close-hw-btn" class="p-1.5 rounded-lg bg-surfaceAlt text-zinc-400 hover:text-white">
@@ -425,30 +425,30 @@
                     </svg>
                 </button>
             </div>
-            <textarea id="hw-textarea" rows="4" placeholder="Напишите домашнее задание..." style="box-sizing:border-box;padding:10px 12px;line-height:1.45;text-indent:0;width:100%" class="block w-full bg-bgMain border border-borderSubtle rounded-xl text-xs text-white placeholder-zinc-400 focus:outline-none focus:border-white/40 mb-3"></textarea>
+            <textarea id="hw-textarea" rows="4" placeholder="РќР°РїРёС€РёС‚Рµ РґРѕРјР°С€РЅРµРµ Р·Р°РґР°РЅРёРµ..." style="box-sizing:border-box;padding:10px 12px;line-height:1.45;text-indent:0;width:100%" class="block w-full bg-bgMain border border-borderSubtle rounded-xl text-xs text-white placeholder-zinc-400 focus:outline-none focus:border-white/40 mb-3"></textarea>
 
             <label style="display:flex;align-items:center;gap:8px;margin:0 0 12px 0;font-size:12px;font-weight:600;color:#d4d4d8;cursor:pointer;">
                 <input id="hw-done-checkbox" type="checkbox" style="width:16px;height:16px;accent-color:#10b981;">
-                <span>Выполнено</span>
+                <span>Р’С‹РїРѕР»РЅРµРЅРѕ</span>
             </label>
 
             <div class="grid grid-cols-2 gap-2">
                 <button type="button" id="clear-hw-btn" class="py-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 text-xs font-semibold text-zinc-300 transition">
-                    Очистить
+                    РћС‡РёСЃС‚РёС‚СЊ
                 </button>
                 <button type="button" id="save-hw-btn" class="py-2 rounded-lg bg-zinc-200 hover:bg-zinc-200 text-xs font-bold text-white transition">
-                    Сохранить ДЗ
+                    РЎРѕС…СЂР°РЅРёС‚СЊ Р”Р—
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Модальное окно: замена / отмена урока / кабинет -->
+    <!-- РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ: Р·Р°РјРµРЅР° / РѕС‚РјРµРЅР° СѓСЂРѕРєР° / РєР°Р±РёРЅРµС‚ -->
     <div id="override-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-end sm:items-center justify-center p-3.5">
         <div class="bg-surface border border-borderSubtle w-full max-w-sm rounded-2xl p-4 shadow-2xl">
             <div class="flex items-center justify-between mb-2">
                 <div>
-                    <h3 id="override-modal-title" class="text-sm font-bold text-white">Изменения урока</h3>
+                    <h3 id="override-modal-title" class="text-sm font-bold text-white">РР·РјРµРЅРµРЅРёСЏ СѓСЂРѕРєР°</h3>
                     <p id="override-modal-sub" class="text-[11px] text-zinc-400"></p>
                 </div>
                 <button type="button" id="close-override-btn" class="p-1.5 rounded-lg bg-surfaceAlt text-zinc-400 hover:text-white">
@@ -460,36 +460,36 @@
 
             <label style="display:flex;align-items:center;gap:8px;margin:0 0 12px 0;font-size:12px;font-weight:600;color:#d4d4d8;cursor:pointer;">
                 <input id="override-cancel" type="checkbox" style="width:16px;height:16px;accent-color:#f43f5e;">
-                <span>Отменить урок</span>
+                <span>РћС‚РјРµРЅРёС‚СЊ СѓСЂРѕРє</span>
             </label>
 
             <div class="space-y-3">
                 <div>
-                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Замена предмета (пусто — без замены)</label>
-                    <input id="override-subject" type="text" placeholder="Например: Литература" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-xs font-medium text-white focus:outline-none focus:border-white/40">
+                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Р—Р°РјРµРЅР° РїСЂРµРґРјРµС‚Р° (РїСѓСЃС‚Рѕ вЂ” Р±РµР· Р·Р°РјРµРЅС‹)</label>
+                    <input id="override-subject" type="text" placeholder="РќР°РїСЂРёРјРµСЂ: Р›РёС‚РµСЂР°С‚СѓСЂР°" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-xs font-medium text-white focus:outline-none focus:border-white/40">
                 </div>
                 <div>
-                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Кабинет</label>
-                    <input id="override-room" type="text" placeholder="Например: 204" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-xs font-medium text-white focus:outline-none focus:border-white/40">
+                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">РљР°Р±РёРЅРµС‚</label>
+                    <input id="override-room" type="text" placeholder="РќР°РїСЂРёРјРµСЂ: 204" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-xs font-medium text-white focus:outline-none focus:border-white/40">
                 </div>
             </div>
 
             <div class="grid grid-cols-2 gap-2 pt-3">
                 <button type="button" id="clear-override-btn" class="py-2 rounded-lg bg-surfaceAlt hover:bg-zinc-800 text-xs font-semibold text-zinc-300 transition">
-                    Очистить
+                    РћС‡РёСЃС‚РёС‚СЊ
                 </button>
                 <button type="button" id="save-override-btn" class="py-2 rounded-lg bg-zinc-200 hover:bg-zinc-200 text-xs font-bold text-white transition">
-                    Сохранить
+                    РЎРѕС…СЂР°РЅРёС‚СЊ
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Модальное окно симуляции времени -->
+    <!-- РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ СЃРёРјСѓР»СЏС†РёРё РІСЂРµРјРµРЅРё -->
     <div id="test-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-end sm:items-center justify-center p-3.5">
         <div class="bg-surface border border-borderSubtle w-full max-w-sm rounded-2xl p-4 shadow-2xl">
             <div class="flex items-center justify-between mb-3">
-                <h3 class="text-sm font-bold text-white">Проверка времени</h3>
+                <h3 class="text-sm font-bold text-white">РџСЂРѕРІРµСЂРєР° РІСЂРµРјРµРЅРё</h3>
                 <button id="close-test-btn" class="p-1.5 rounded-lg bg-surfaceAlt text-zinc-400 hover:text-white">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
@@ -499,44 +499,44 @@
 
             <div class="space-y-3">
                 <div>
-                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">День недели</label>
+                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Р”РµРЅСЊ РЅРµРґРµР»Рё</label>
                     <select id="sim-day-select" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-xs font-medium text-white focus:outline-none focus:border-white/40">
-                        <option value="1">Понедельник (с 1-го урока)</option>
-                        <option value="2">Вторник (с 0-го урока)</option>
-                        <option value="3">Среда (с 0-го урока)</option>
-                        <option value="4">Четверг (с 0-го урока)</option>
-                        <option value="5">Пятница (с 0-го урока)</option>
-                        <option value="6">Суббота (Выходной)</option>
-                        <option value="0">Воскресенье (Выходной)</option>
+                        <option value="1">РџРѕРЅРµРґРµР»СЊРЅРёРє (СЃ 1-РіРѕ СѓСЂРѕРєР°)</option>
+                        <option value="2">Р’С‚РѕСЂРЅРёРє (СЃ 0-РіРѕ СѓСЂРѕРєР°)</option>
+                        <option value="3">РЎСЂРµРґР° (СЃ 0-РіРѕ СѓСЂРѕРєР°)</option>
+                        <option value="4">Р§РµС‚РІРµСЂРі (СЃ 0-РіРѕ СѓСЂРѕРєР°)</option>
+                        <option value="5">РџСЏС‚РЅРёС†Р° (СЃ 0-РіРѕ СѓСЂРѕРєР°)</option>
+                        <option value="6">РЎСѓР±Р±РѕС‚Р° (Р’С‹С…РѕРґРЅРѕР№)</option>
+                        <option value="0">Р’РѕСЃРєСЂРµСЃРµРЅСЊРµ (Р’С‹С…РѕРґРЅРѕР№)</option>
                     </select>
                 </div>
 
                 <div>
-                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Время</label>
+                    <label class="block text-[11px] font-medium text-zinc-400 mb-1">Р’СЂРµРјСЏ</label>
                     <input type="time" id="sim-time-input" value="13:15" class="w-full bg-bgMain border border-borderSubtle rounded-lg px-3 py-2 text-sm font-mono font-semibold text-white focus:outline-none focus:border-white/40">
                 </div>
 
                 <div>
-                    <span class="block text-[10px] font-medium text-zinc-500 mb-1.5">Быстрый тест:</span>
+                    <span class="block text-[10px] font-medium text-zinc-500 mb-1.5">Р‘С‹СЃС‚СЂС‹Р№ С‚РµСЃС‚:</span>
                     <div class="grid grid-cols-2 gap-1.5">
                         <button type="button" data-preset-day="2" data-preset-time="12:25" class="preset-btn text-left px-2.5 py-1.5 rounded-lg bg-bgMain hover:bg-surfaceAlt border border-borderSubtle text-[11px] text-zinc-300">
-                            Вт • 12:25 (0-й урок)
+                            Р’С‚ вЂў 12:25 (0-Р№ СѓСЂРѕРє)
                         </button>
                         <button type="button" data-preset-day="1" data-preset-time="13:45" class="preset-btn text-left px-2.5 py-1.5 rounded-lg bg-bgMain hover:bg-surfaceAlt border border-borderSubtle text-[11px] text-zinc-300">
-                            Пн • 13:45 (Перемена)
+                            РџРЅ вЂў 13:45 (РџРµСЂРµРјРµРЅР°)
                         </button>
                         <button type="button" data-preset-day="4" data-preset-time="17:30" class="preset-btn text-left px-2.5 py-1.5 rounded-lg bg-bgMain hover:bg-surfaceAlt border border-borderSubtle text-[11px] text-zinc-300">
-                            Чт • 17:30 (Последний)
+                            Р§С‚ вЂў 17:30 (РџРѕСЃР»РµРґРЅРёР№)
                         </button>
                         <button type="button" data-preset-day="3" data-preset-time="11:50" class="preset-btn text-left px-2.5 py-1.5 rounded-lg bg-bgMain hover:bg-surfaceAlt border border-borderSubtle text-[11px] text-zinc-300">
-                            Ср • 11:50 (До уроков)
+                            РЎСЂ вЂў 11:50 (Р”Рѕ СѓСЂРѕРєРѕРІ)
                         </button>
                     </div>
                 </div>
 
                 <div class="pt-1">
                     <button id="apply-sim-btn" class="w-full py-2 px-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 border border-white/25 text-xs font-bold text-white transition">
-                        Применить
+                        РџСЂРёРјРµРЅРёС‚СЊ
                     </button>
                 </div>
             </div>
@@ -556,82 +556,82 @@
 
         const WEEKLY_SCHEDULE = {
             1: {
-                name: 'Понедельник',
-                shortName: 'Пн',
+                name: 'РџРѕРЅРµРґРµР»СЊРЅРёРє',
+                shortName: 'РџРЅ',
                 lessons: [
-                    { num: 1, subject: 'Разговоры о важном' },
-                    { num: 2, subject: 'История' },
-                    { num: 3, subject: 'Русский язык' },
-                    { num: 4, subject: 'ОБЗР' },
-                    { num: 5, subject: 'Алгебра' },
-                    { num: 6, subject: 'Геометрия' }
+                    { num: 1, subject: 'Р Р°Р·РіРѕРІРѕСЂС‹ Рѕ РІР°Р¶РЅРѕРј' },
+                    { num: 2, subject: 'РСЃС‚РѕСЂРёСЏ' },
+                    { num: 3, subject: 'Р СѓСЃСЃРєРёР№ СЏР·С‹Рє' },
+                    { num: 4, subject: 'РћР‘Р—Р ' },
+                    { num: 5, subject: 'РђР»РіРµР±СЂР°' },
+                    { num: 6, subject: 'Р“РµРѕРјРµС‚СЂРёСЏ' }
                 ]
             },
             2: {
-                name: 'Вторник',
-                shortName: 'Вт',
+                name: 'Р’С‚РѕСЂРЅРёРє',
+                shortName: 'Р’С‚',
                 lessons: [
-                    { num: 0, subject: 'Адыгейский язык' },
-                    { num: 1, subject: 'Родной язык' },
-                    { num: 2, subject: 'История' },
-                    { num: 3, subject: 'Информатика' },
-                    { num: 4, subject: 'Биология' },
-                    { num: 5, subject: 'ВиС' },
-                    { num: 6, subject: 'Алгебра' }
+                    { num: 0, subject: 'РђРґС‹РіРµР№СЃРєРёР№ СЏР·С‹Рє' },
+                    { num: 1, subject: 'Р РѕРґРЅРѕР№ СЏР·С‹Рє' },
+                    { num: 2, subject: 'РСЃС‚РѕСЂРёСЏ' },
+                    { num: 3, subject: 'РРЅС„РѕСЂРјР°С‚РёРєР°' },
+                    { num: 4, subject: 'Р‘РёРѕР»РѕРіРёСЏ' },
+                    { num: 5, subject: 'Р’РёРЎ' },
+                    { num: 6, subject: 'РђР»РіРµР±СЂР°' }
                 ]
             },
             3: {
-                name: 'Среда',
-                shortName: 'Ср',
+                name: 'РЎСЂРµРґР°',
+                shortName: 'РЎСЂ',
                 lessons: [
-                    { num: 0, subject: 'Физ-ра' },
-                    { num: 1, subject: 'Музыка' },
-                    { num: 2, subject: 'История' },
-                    { num: 3, subject: 'Физика' },
-                    { num: 4, subject: 'Английский язык' },
-                    { num: 5, subject: 'География' },
-                    { num: 6, subject: 'Физика' }
+                    { num: 0, subject: 'Р¤РёР·-СЂР°' },
+                    { num: 1, subject: 'РњСѓР·С‹РєР°' },
+                    { num: 2, subject: 'РСЃС‚РѕСЂРёСЏ' },
+                    { num: 3, subject: 'Р¤РёР·РёРєР°' },
+                    { num: 4, subject: 'РђРЅРіР»РёР№СЃРєРёР№ СЏР·С‹Рє' },
+                    { num: 5, subject: 'Р“РµРѕРіСЂР°С„РёСЏ' },
+                    { num: 6, subject: 'Р¤РёР·РёРєР°' }
                 ]
             },
             4: {
-                name: 'Четверг',
-                shortName: 'Чт',
+                name: 'Р§РµС‚РІРµСЂРі',
+                shortName: 'Р§С‚',
                 lessons: [
-                    { num: 0, subject: 'Алгебра' },
-                    { num: 1, subject: 'Геометрия' },
-                    { num: 2, subject: 'Химия' },
-                    { num: 3, subject: 'Английский' },
-                    { num: 4, subject: 'Технология' },
-                    { num: 5, subject: 'Русский язык' },
-                    { num: 6, subject: 'Литература' }
+                    { num: 0, subject: 'РђР»РіРµР±СЂР°' },
+                    { num: 1, subject: 'Р“РµРѕРјРµС‚СЂРёСЏ' },
+                    { num: 2, subject: 'РҐРёРјРёСЏ' },
+                    { num: 3, subject: 'РђРЅРіР»РёР№СЃРєРёР№' },
+                    { num: 4, subject: 'РўРµС…РЅРѕР»РѕРіРёСЏ' },
+                    { num: 5, subject: 'Р СѓСЃСЃРєРёР№ СЏР·С‹Рє' },
+                    { num: 6, subject: 'Р›РёС‚РµСЂР°С‚СѓСЂР°' }
                 ]
             },
             5: {
-                name: 'Пятница',
-                shortName: 'Пт',
+                name: 'РџСЏС‚РЅРёС†Р°',
+                shortName: 'РџС‚',
                 lessons: [
-                    { num: 0, subject: 'Физ-ра' },
-                    { num: 1, subject: 'Биология' },
-                    { num: 2, subject: 'Химия' },
-                    { num: 3, subject: 'География' },
-                    { num: 4, subject: 'Английский' },
-                    { num: 5, subject: 'Русский язык' },
-                    { num: 6, subject: 'Литература' }
+                    { num: 0, subject: 'Р¤РёР·-СЂР°' },
+                    { num: 1, subject: 'Р‘РёРѕР»РѕРіРёСЏ' },
+                    { num: 2, subject: 'РҐРёРјРёСЏ' },
+                    { num: 3, subject: 'Р“РµРѕРіСЂР°С„РёСЏ' },
+                    { num: 4, subject: 'РђРЅРіР»РёР№СЃРєРёР№' },
+                    { num: 5, subject: 'Р СѓСЃСЃРєРёР№ СЏР·С‹Рє' },
+                    { num: 6, subject: 'Р›РёС‚РµСЂР°С‚СѓСЂР°' }
                 ]
             },
             6: {
-                name: 'Суббота',
-                shortName: 'Сб',
+                name: 'РЎСѓР±Р±РѕС‚Р°',
+                shortName: 'РЎР±',
                 lessons: []
             },
             0: {
-                name: 'Воскресенье',
-                shortName: 'Вс',
+                name: 'Р’РѕСЃРєСЂРµСЃРµРЅСЊРµ',
+                shortName: 'Р’СЃ',
                 lessons: []
             }
         };
 
-        const MONTHS_RU = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+        const MONTHS_RU = ['СЏРЅРІ', 'С„РµРІ', 'РјР°СЂ', 'Р°РїСЂ', 'РјР°СЏ', 'РёСЋРЅ', 'РёСЋР»', 'Р°РІРі', 'СЃРµРЅ', 'РѕРєС‚', 'РЅРѕСЏ', 'РґРµРє'];
 
         const HW_KEY = 'sched_homework_v1';
         const OVERRIDES_KEY = 'sched_overrides_v1';
@@ -705,7 +705,7 @@
             clearOverrideBtn: document.getElementById('clear-override-btn')
         };
 
-        // ---------- Хранилища ----------
+        // ---------- РҐСЂР°РЅРёР»РёС‰Р° ----------
         function loadHomeworkStore() {
             try { return JSON.parse(localStorage.getItem(HW_KEY) || '{}') || {}; }
             catch (e) { return {}; }
@@ -732,7 +732,7 @@
             catch (e) {}
         }
 
-        // ---------- Дата/время ----------
+        // ---------- Р”Р°С‚Р°/РІСЂРµРјСЏ ----------
         function getDateObjWithOffset(refDate, dayOffset = 0) {
             return new Date(refDate.getFullYear(), refDate.getMonth(), refDate.getDate() + dayOffset);
         }
@@ -759,9 +759,9 @@
         function formatLessonCount(n) {
             const m10 = n % 10;
             const m100 = n % 100;
-            if (m10 === 1 && m100 !== 11) return 'урок';
-            if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return 'урока';
-            return 'уроков';
+            if (m10 === 1 && m100 !== 11) return 'СѓСЂРѕРє';
+            if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return 'СѓСЂРѕРєР°';
+            return 'СѓСЂРѕРєРѕРІ';
         }
         function getDayAndMonthForWeekday(refDate, targetDayOfWeek, dayOffset = 0) {
             const d = getDateObjWithOffset(refDate, dayOffset);
@@ -806,7 +806,7 @@
             return getDateObjWithOffset(monday, tabDayIdx - 1);
         }
 
-        // ---------- Замены / отмена / кабинет ----------
+        // ---------- Р—Р°РјРµРЅС‹ / РѕС‚РјРµРЅР° / РєР°Р±РёРЅРµС‚ ----------
         function overrideKey(dateObj, lessonNum) {
             return `${formatIsoDateKey(dateObj)}_${lessonNum}`;
         }
@@ -856,20 +856,20 @@
         }
 
         function lessonDisplayName(l) {
-            return l.subject + (l.room ? ` · каб. ${l.room}` : '');
+            return l.subject + (l.room ? ` В· РєР°Р±. ${l.room}` : '');
         }
 
-        // Цветная точка у предмета
+        // Р¦РІРµС‚РЅР°СЏ С‚РѕС‡РєР° Сѓ РїСЂРµРґРјРµС‚Р°
         const SUBJECT_COLOR_CACHE = new Map();
         function getSubjectColor(subject) {
             if (SUBJECT_COLOR_CACHE.has(subject)) return SUBJECT_COLOR_CACHE.get(subject);
             const s = String(subject || '').toLowerCase();
             let color = '#f4f4f5';
-            if (/(алгебр|геометр|физик|хими|информат|математ)/.test(s)) color = '#f4f4f5';
-            else if (/(русск|литератур|истор|обществ|англ|родн|адыг|язык)/.test(s)) color = '#c084fc';
-            else if (/(биолог|географ|эколог|окруж)/.test(s)) color = '#34d399';
-            else if (/(физ|технолог|музык|изо|обзр|вис|труд)/.test(s)) color = '#fbbf24';
-            else if (/(разговор|важн)/.test(s)) color = '#f472b6';
+            if (/(Р°Р»РіРµР±СЂ|РіРµРѕРјРµС‚СЂ|С„РёР·РёРє|С…РёРјРё|РёРЅС„РѕСЂРјР°С‚|РјР°С‚РµРјР°С‚)/.test(s)) color = '#f4f4f5';
+            else if (/(СЂСѓСЃСЃРє|Р»РёС‚РµСЂР°С‚СѓСЂ|РёСЃС‚РѕСЂ|РѕР±С‰РµСЃС‚РІ|Р°РЅРіР»|СЂРѕРґРЅ|Р°РґС‹Рі|СЏР·С‹Рє)/.test(s)) color = '#c084fc';
+            else if (/(Р±РёРѕР»РѕРі|РіРµРѕРіСЂР°С„|СЌРєРѕР»РѕРі|РѕРєСЂСѓР¶)/.test(s)) color = '#34d399';
+            else if (/(С„РёР·|С‚РµС…РЅРѕР»РѕРі|РјСѓР·С‹Рє|РёР·Рѕ|РѕР±Р·СЂ|РІРёСЃ|С‚СЂСѓРґ)/.test(s)) color = '#fbbf24';
+            else if (/(СЂР°Р·РіРѕРІРѕСЂ|РІР°Р¶РЅ)/.test(s)) color = '#f472b6';
             SUBJECT_COLOR_CACHE.set(subject, color);
             return color;
         }
@@ -905,7 +905,7 @@
             if (document.visibilityState === 'visible' && wakeWanted) updateWakeLock(true);
         });
 
-        // ---------- Отрисовка ----------
+        // ---------- РћС‚СЂРёСЃРѕРІРєР° ----------
         function renderDayTabs(actualTodayDay, timeState) {
           const daysOrder = [1, 2, 3, 4, 5];
           const container = el.dayTabs;
@@ -943,16 +943,16 @@
           const monMonth = MONTHS_RU[monDate.getMonth()];
           const friMonth = MONTHS_RU[friDate.getMonth()];
           const rangeText = monDate.getMonth() === friDate.getMonth()
-            ? `${monDate.getDate()}–${friDate.getDate()} ${monMonth}`
-            : `${monDate.getDate()} ${monMonth}–${friDate.getDate()} ${friMonth}`;
+            ? `${monDate.getDate()}вЂ“${friDate.getDate()} ${monMonth}`
+            : `${monDate.getDate()} ${monMonth}вЂ“${friDate.getDate()} ${friMonth}`;
 
           let weekTopLabel;
-          if (selectedWeekOffset === 0) weekTopLabel = 'Эта неделя';
-          else if (selectedWeekOffset === 1) weekTopLabel = 'Следующая';
-          else if (selectedWeekOffset === -1) weekTopLabel = 'Предыдущая';
+          if (selectedWeekOffset === 0) weekTopLabel = 'Р­С‚Р° РЅРµРґРµР»СЏ';
+          else if (selectedWeekOffset === 1) weekTopLabel = 'РЎР»РµРґСѓСЋС‰Р°СЏ';
+          else if (selectedWeekOffset === -1) weekTopLabel = 'РџСЂРµРґС‹РґСѓС‰Р°СЏ';
           else {
             const sign = selectedWeekOffset > 0 ? `+${selectedWeekOffset}` : String(selectedWeekOffset);
-            weekTopLabel = `Неделя ${sign}`;
+            weekTopLabel = `РќРµРґРµР»СЏ ${sign}`;
           }
 
           const labelHtml =
@@ -1035,7 +1035,7 @@
             if (btn._date.textContent !== ds) btn._date.textContent = ds;
           });
 
-          // ---- Metrics (cached; width выставляется только при смене metrics) ----
+          // ---- Metrics (cached; width РІС‹СЃС‚Р°РІР»СЏРµС‚СЃСЏ С‚РѕР»СЊРєРѕ РїСЂРё СЃРјРµРЅРµ metrics) ----
           const getMetrics = () => {
             if (st.metrics) return st.metrics;
             const rect = container.getBoundingClientRect();
@@ -1173,7 +1173,7 @@
             container.addEventListener('pointercancel', (e) => finishPointer(e, true));
           }
 
-          // ---- Resize observer (сброс metrics и пересчёт ширины thumb) ----
+          // ---- Resize observer (СЃР±СЂРѕСЃ metrics Рё РїРµСЂРµСЃС‡С‘С‚ С€РёСЂРёРЅС‹ thumb) ----
           if (!st.resizeBound) {
             st.resizeBound = true;
             try {
@@ -1203,8 +1203,8 @@
             activeOverrideKey = overrideKey(dateObj, lesson.num);
             const store = loadOverrides();
             const ov = getOverrideFor(dateObj, lesson.num, store);
-            el.overrideModalTitle.textContent = `${lesson.subject} • изменения`;
-            el.overrideModalSub.textContent = `${dayName}, ${dateStr} (${lesson.num}-й урок)`;
+            el.overrideModalTitle.textContent = `${lesson.subject} вЂў РёР·РјРµРЅРµРЅРёСЏ`;
+            el.overrideModalSub.textContent = `${dayName}, ${dateStr} (${lesson.num}-Р№ СѓСЂРѕРє)`;
             el.overrideCancel.checked = ov.cancel;
             el.overrideSubject.value = ov.subject;
             el.overrideRoom.value = ov.room;
@@ -1220,10 +1220,10 @@
             wrap.className = 'bg-surface border border-borderSubtle rounded-xl p-4 text-center';
             const title = document.createElement('div');
             title.className = 'text-sm font-semibold text-white mb-0.5';
-            title.textContent = `${rawDay ? rawDay.name : 'День'} — Выходной`;
+            title.textContent = `${rawDay ? rawDay.name : 'Р”РµРЅСЊ'} вЂ” Р’С‹С…РѕРґРЅРѕР№`;
             const sub = document.createElement('p');
             sub.className = 'text-xs text-zinc-400';
-            sub.textContent = 'Уроков нет';
+            sub.textContent = 'РЈСЂРѕРєРѕРІ РЅРµС‚';
             wrap.appendChild(title);
             wrap.appendChild(sub);
             el.lessonsList.appendChild(wrap);
@@ -1260,10 +1260,10 @@
             toggle.className = 'w-full flex items-center justify-between px-3 py-2 rounded-xl bg-surface border border-borderSubtle text-[11px] font-semibold text-zinc-300 active:scale-95 transition';
             const label = document.createElement('span');
             label.textContent = pastCollapsed
-              ? `Показать прошедшие (${pastCount})`
-              : `Прошло ${pastCount} ${formatLessonCount(pastCount)}`;
+              ? `РџРѕРєР°Р·Р°С‚СЊ РїСЂРѕС€РµРґС€РёРµ (${pastCount})`
+              : `РџСЂРѕС€Р»Рѕ ${pastCount} ${formatLessonCount(pastCount)}`;
             const chevron = document.createElement('span');
-            chevron.textContent = pastCollapsed ? '▸' : '▴';
+            chevron.textContent = pastCollapsed ? 'в–ё' : 'в–ґ';
             toggle.appendChild(label);
             toggle.appendChild(chevron);
             toggle.addEventListener('click', () => {
@@ -1303,10 +1303,10 @@
               badgeText = String(lesson.num);
             } else if (state === 'cancelled') {
               badge.className = 'w-7 h-7 rounded-lg bg-zinc-800/80 text-zinc-500 font-mono text-xs flex items-center justify-center shrink-0';
-              badgeText = '✕';
+              badgeText = 'вњ•';
             } else if (state === 'past') {
               badge.className = 'w-7 h-7 rounded-lg bg-zinc-800/80 text-zinc-400 font-mono text-xs flex items-center justify-center shrink-0';
-              badgeText = '✓';
+              badgeText = 'вњ“';
             } else {
               badge.className = 'w-7 h-7 rounded-lg bg-surfaceAlt text-zinc-300 font-mono font-semibold text-xs border border-borderSubtle flex items-center justify-center shrink-0';
               badgeText = String(lesson.num);
@@ -1341,10 +1341,10 @@
             titleWrap.appendChild(titleRow);
 
             const subParts = [];
-            if (state === 'active') subParts.push({ text: `Идёт сейчас • до ${bell.end}`, cls: 'text-zinc-200 font-medium' });
-            if (state === 'cancelled') subParts.push({ text: 'Урок отменён', cls: 'text-zinc-400' });
-            if (lesson.replaced && !lesson.cancelled) subParts.push({ text: `вместо: ${lesson.originalSubject}`, cls: 'text-amber-300' });
-            if (lesson.room && !lesson.cancelled) subParts.push({ text: `каб. ${lesson.room}`, cls: 'text-zinc-400' });
+            if (state === 'active') subParts.push({ text: `РРґС‘С‚ СЃРµР№С‡Р°СЃ вЂў РґРѕ ${bell.end}`, cls: 'text-zinc-200 font-medium' });
+            if (state === 'cancelled') subParts.push({ text: 'РЈСЂРѕРє РѕС‚РјРµРЅС‘РЅ', cls: 'text-zinc-400' });
+            if (lesson.replaced && !lesson.cancelled) subParts.push({ text: `РІРјРµСЃС‚Рѕ: ${lesson.originalSubject}`, cls: 'text-amber-300' });
+            if (lesson.room && !lesson.cancelled) subParts.push({ text: `РєР°Р±. ${lesson.room}`, cls: 'text-zinc-400' });
 
             if (subParts.length) {
               const subDiv = document.createElement('div');
@@ -1352,7 +1352,7 @@
               subParts.forEach((p, i) => {
                 if (i > 0) {
                   const sep = document.createElement('span');
-                  sep.textContent = ' • ';
+                  sep.textContent = ' вЂў ';
                   subDiv.appendChild(sep);
                 }
                 const sp = document.createElement('span');
@@ -1377,7 +1377,7 @@
             } else {
               timeSpan.className = 'text-[11px] font-mono text-zinc-400 shrink-0';
             }
-            timeSpan.textContent = `${bell.start}–${bell.end}`;
+            timeSpan.textContent = `${bell.start}вЂ“${bell.end}`;
             rightWrap.appendChild(timeSpan);
 
             const slotKey = `${isoKeyDate}_${lesson.num}_${lesson.originalSubject}`;
@@ -1390,13 +1390,13 @@
                 ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35 hover:bg-emerald-500/25'
                 : 'bg-surfaceAlt text-zinc-300 border-borderSubtle hover:bg-zinc-800';
               hwBtnEl.className = `px-2 py-1 rounded-md text-[10px] font-semibold border transition ${hwBtnClass}`;
-              hwBtnEl.textContent = hwEntry.text ? (hwEntry.done ? '✓ ДЗ' : 'ДЗ') : '+ ДЗ';
+              hwBtnEl.textContent = hwEntry.text ? (hwEntry.done ? 'вњ“ Р”Р—' : 'Р”Р—') : '+ Р”Р—';
               hwBtnEl.addEventListener('click', (e) => {
                 e.stopPropagation();
                 openHomeworkModal(
                   slotKey,
-                  `${lesson.subject} • ДЗ`,
-                  `${rawDay.name}, ${tabDateStr} (${lesson.num}-й урок)`
+                  `${lesson.subject} вЂў Р”Р—`,
+                  `${rawDay.name}, ${tabDateStr} (${lesson.num}-Р№ СѓСЂРѕРє)`
                 );
               });
               rightWrap.appendChild(hwBtnEl);
@@ -1409,7 +1409,7 @@
             if (hwEntry.text) {
               const hwBox = document.createElement('div');
               hwBox.className = 'text-xs text-emerald-200/90 bg-emerald-500/10 border border-emerald-500/20 rounded-lg px-2.5 py-1.5 whitespace-pre-wrap break-words' + (hwEntry.done ? ' line-through opacity-50' : '');
-              hwBox.textContent = (hwEntry.done ? '✓ ' : '') + hwEntry.text;
+              hwBox.textContent = (hwEntry.done ? 'вњ“ ' : '') + hwEntry.text;
               card.appendChild(hwBox);
             }
 
@@ -1423,7 +1423,7 @@
           el.lessonsList.appendChild(frag);
         }
 
-        // Кэш последних записанных значений, чтобы не дёргать DOM каждую секунду
+        // РљСЌС€ РїРѕСЃР»РµРґРЅРёС… Р·Р°РїРёСЃР°РЅРЅС‹С… Р·РЅР°С‡РµРЅРёР№, С‡С‚РѕР±С‹ РЅРµ РґС‘СЂРіР°С‚СЊ DOM РєР°Р¶РґСѓСЋ СЃРµРєСѓРЅРґСѓ
         const _uiCache = Object.create(null);
         function _setText(node, text, key) {
           if (!node) return;
@@ -1438,6 +1438,80 @@
             _uiCache[key] = html;
             node.innerHTML = html;
           }
+        }
+        function animateLessonsListSwitch(dir) {
+          const list = el.lessonsList;
+          if (!list) return;
+          if (list._daySwitchAnimation) {
+            list._daySwitchAnimation.cancel();
+            list._daySwitchAnimation = null;
+          }
+
+          if (getComputedStyle(list).position === 'static') {
+            list.style.position = 'relative';
+          }
+
+          list.querySelectorAll('.lessons-sheen-wrap').forEach(n => n.remove());
+          const items = Array.from(list.children);
+          const sign = dir >= 0 ? 1 : -1;
+          const staggerStep = 20;
+          const maxStagger = 6;
+          const duration = 280;
+          const easing = 'cubic-bezier(0.19, 1, 0.22, 1)';
+
+          items.forEach((item, i) => {
+            if (item._switchAnim) item._switchAnim.cancel();
+            const delay = Math.min(i, maxStagger) * staggerStep;
+            const startX = sign * (28 + Math.min(i, 3) * 5);
+            const startY = Math.min(i, 4) * 5;
+            item._switchAnim = item.animate(
+              [
+                {
+                  opacity: 0,
+                  transform: `translate3d(${startX}px, ${startY}px, 0) scale(0.982) skewX(${sign * -1.1}deg)`
+                },
+                {
+                  opacity: 1,
+                  transform: 'translate3d(0px, 0px, 0) scale(1) skewX(0deg)'
+                }
+              ],
+              {
+                duration,
+                delay,
+                easing,
+                fill: 'backwards'
+              }
+            );
+          });
+
+          const sheenWrap = document.createElement('div');
+          sheenWrap.className = 'lessons-sheen-wrap';
+          sheenWrap.style.cssText = 'position:absolute;top:0;right:0;bottom:0;left:0;margin:0;pointer-events:none;overflow:hidden;border-radius:14px;z-index:2;';
+          const sheen = document.createElement('div');
+          sheen.style.cssText = 'position:absolute;top:-22%;bottom:-22%;width:64%;left:0;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,0.09) 50%,rgba(255,255,255,0) 100%);will-change:transform,opacity;';
+          sheenWrap.appendChild(sheen);
+          list.appendChild(sheenWrap);
+
+          const fromX = sign > 0 ? '-70%' : '170%';
+          const toX = sign > 0 ? '170%' : '-70%';
+          const sheenAnim = sheen.animate(
+            [
+              { transform: `translate3d(${fromX}, 0, 0)`, opacity: 0 },
+              { opacity: 0.78, offset: 0.4 },
+              { transform: `translate3d(${toX}, 0, 0)`, opacity: 0 }
+            ],
+            {
+              duration: 420,
+              easing: 'cubic-bezier(0.19, 1, 0.22, 1)',
+              fill: 'both'
+            }
+          );
+          list._daySwitchAnimation = sheenAnim;
+          const cleanup = () => {
+            if (sheenWrap.parentNode === list) sheenWrap.remove();
+          };
+          sheenAnim.onfinish = cleanup;
+          sheenAnim.oncancel = cleanup;
         }
 
         function updateUI() {
@@ -1471,9 +1545,9 @@
                 const nextSchool = getNextEffectiveSchoolDay(currentDateObj, ovStore);
 
                 setStatusStyle('weekend');
-                _setText(el.statusText, allCancelled ? 'УРОКИ ОТМЕНЕНЫ' : 'ВЫХОДНОЙ', 'statusText');
-                _setText(el.lessonNumBadge, allCancelled ? 'Отмена' : 'Отдых', 'lessonNumBadge');
-                _setText(el.mainTitle, allCancelled ? 'Все уроки отменены' : 'Сегодня уроков нет', 'mainTitle');
+                _setText(el.statusText, allCancelled ? 'РЈР РћРљР РћРўРњР•РќР•РќР«' : 'Р’Р«РҐРћР”РќРћР™', 'statusText');
+                _setText(el.lessonNumBadge, allCancelled ? 'РћС‚РјРµРЅР°' : 'РћС‚РґС‹С…', 'lessonNumBadge');
+                _setText(el.mainTitle, allCancelled ? 'Р’СЃРµ СѓСЂРѕРєРё РѕС‚РјРµРЅРµРЅС‹' : 'РЎРµРіРѕРґРЅСЏ СѓСЂРѕРєРѕРІ РЅРµС‚', 'mainTitle');
                 _setText(el.mainSubjectDate, activeDateStr, 'mainSubjectDate');
                 el.timerContainer.classList.add('hidden');
 
@@ -1481,9 +1555,9 @@
                     const firstNextLesson = nextSchool.lessons[0];
                     const firstBell = BELL_SCHEDULE[firstNextLesson.num];
                     const nextDayDateStr = formatShortRuDate(nextSchool.dateObj);
-                    _setHtml(el.subTimeInfo, `<span>Следующий день: <strong class="text-zinc-200">${nextSchool.dayName}</strong></span>`, 'subTimeInfo');
+                    _setHtml(el.subTimeInfo, `<span>РЎР»РµРґСѓСЋС‰РёР№ РґРµРЅСЊ: <strong class="text-zinc-200">${nextSchool.dayName}</strong></span>`, 'subTimeInfo');
                     el.nextLessonBox.classList.remove('hidden');
-                    _setText(el.nextLessonHeader, `${nextSchool.dayName} • ${firstNextLesson.num}-й урок`, 'nextHeader');
+                    _setText(el.nextLessonHeader, `${nextSchool.dayName} вЂў ${firstNextLesson.num}-Р№ СѓСЂРѕРє`, 'nextHeader');
                     _setText(el.nextLessonName, lessonDisplayName(firstNextLesson), 'nextName');
                     _setText(el.nextLessonDate, nextDayDateStr, 'nextDate');
                     _setHtml(el.nextLessonTime, `<span class="text-xs font-mono font-semibold px-2 py-1 rounded-md bg-bgMain text-zinc-200 border border-borderSubtle">${firstBell.start}</span>`, 'nextTime');
@@ -1504,19 +1578,19 @@
                     const remainingSec = firstStartSec - currentSeconds;
 
                     setStatusStyle('before');
-                    _setText(el.statusText, 'ДО УРОКОВ', 'statusText');
-                    _setText(el.lessonNumBadge, `С ${firstLesson.num}-го`, 'lessonNumBadge');
+                    _setText(el.statusText, 'Р”Рћ РЈР РћРљРћР’', 'statusText');
+                    _setText(el.lessonNumBadge, `РЎ ${firstLesson.num}-РіРѕ`, 'lessonNumBadge');
                     _setText(el.mainTitle, firstLesson.subject, 'mainTitle');
                     _setText(el.mainSubjectDate, activeDateStr, 'mainSubjectDate');
-                    _setHtml(el.subTimeInfo, `<span>Начало в <strong class="text-white">${firstBell.start}</strong></span><span class="text-zinc-600">•</span><span>Конец в ${firstBell.end}</span>`, 'subTimeInfo');
+                    _setHtml(el.subTimeInfo, `<span>РќР°С‡Р°Р»Рѕ РІ <strong class="text-white">${firstBell.start}</strong></span><span class="text-zinc-600">вЂў</span><span>РљРѕРЅРµС† РІ ${firstBell.end}</span>`, 'subTimeInfo');
 
                     el.timerContainer.classList.remove('hidden');
-                    _setText(el.timerLabel, `До начала ${firstLesson.num}-го урока`, 'timerLabel');
+                    _setText(el.timerLabel, `Р”Рѕ РЅР°С‡Р°Р»Р° ${firstLesson.num}-РіРѕ СѓСЂРѕРєР°`, 'timerLabel');
                     _setText(el.countdownDisplay, formatCountdown(remainingSec), 'countdown');
                     el.progressWrapper.classList.add('hidden');
 
                     el.nextLessonBox.classList.remove('hidden');
-                    _setText(el.nextLessonHeader, `Первый урок • ${firstLesson.num}-й`, 'nextHeader');
+                    _setText(el.nextLessonHeader, `РџРµСЂРІС‹Р№ СѓСЂРѕРє вЂў ${firstLesson.num}-Р№`, 'nextHeader');
                     _setText(el.nextLessonName, lessonDisplayName(firstLesson), 'nextName');
                     _setText(el.nextLessonDate, activeDateStr, 'nextDate');
                     _setHtml(el.nextLessonTime, `<span class="text-xs font-mono font-semibold px-2 py-1 rounded-md bg-bgMain text-zinc-200 border border-borderSubtle">${firstBell.start}</span>`, 'nextTime');
@@ -1524,11 +1598,11 @@
                     const nextSchool = getNextEffectiveSchoolDay(currentDateObj, ovStore);
 
                     setStatusStyle('finished');
-                    _setText(el.statusText, 'УРОКИ ОКОНЧЕНЫ', 'statusText');
-                    _setText(el.lessonNumBadge, 'Всё', 'lessonNumBadge');
-                    _setText(el.mainTitle, 'На сегодня всё', 'mainTitle');
+                    _setText(el.statusText, 'РЈР РћРљР РћРљРћРќР§Р•РќР«', 'statusText');
+                    _setText(el.lessonNumBadge, 'Р’СЃС‘', 'lessonNumBadge');
+                    _setText(el.mainTitle, 'РќР° СЃРµРіРѕРґРЅСЏ РІСЃС‘', 'mainTitle');
                     _setText(el.mainSubjectDate, activeDateStr, 'mainSubjectDate');
-                    _setHtml(el.subTimeInfo, `<span>Закончили в ${lastBell.end}</span>`, 'subTimeInfo');
+                    _setHtml(el.subTimeInfo, `<span>Р—Р°РєРѕРЅС‡РёР»Рё РІ ${lastBell.end}</span>`, 'subTimeInfo');
                     el.timerContainer.classList.add('hidden');
 
                     if (nextSchool) {
@@ -1536,17 +1610,17 @@
                         const firstNextBell = BELL_SCHEDULE[firstNextLesson.num];
                         const nextDayDateStr = formatShortRuDate(nextSchool.dateObj);
                         const dayAccMap = {
-                            'понедельник': 'понедельник',
-                            'вторник': 'вторник',
-                            'среда': 'среду',
-                            'четверг': 'четверг',
-                            'пятница': 'пятницу',
-                            'суббота': 'субботу',
-                            'воскресенье': 'воскресенье'
+                            'РїРѕРЅРµРґРµР»СЊРЅРёРє': 'РїРѕРЅРµРґРµР»СЊРЅРёРє',
+                            'РІС‚РѕСЂРЅРёРє': 'РІС‚РѕСЂРЅРёРє',
+                            'СЃСЂРµРґР°': 'СЃСЂРµРґСѓ',
+                            'С‡РµС‚РІРµСЂРі': 'С‡РµС‚РІРµСЂРі',
+                            'РїСЏС‚РЅРёС†Р°': 'РїСЏС‚РЅРёС†Сѓ',
+                            'СЃСѓР±Р±РѕС‚Р°': 'СЃСѓР±Р±РѕС‚Сѓ',
+                            'РІРѕСЃРєСЂРµСЃРµРЅСЊРµ': 'РІРѕСЃРєСЂРµСЃРµРЅСЊРµ'
                         };
                         const nextDayAcc = dayAccMap[nextSchool.dayName.toLowerCase()] || nextSchool.dayName.toLowerCase();
                         el.nextLessonBox.classList.remove('hidden');
-                        _setText(el.nextLessonHeader, `В ${nextDayAcc} • ${firstNextLesson.num}-й урок`, 'nextHeader');
+                        _setText(el.nextLessonHeader, `Р’ ${nextDayAcc} вЂў ${firstNextLesson.num}-Р№ СѓСЂРѕРє`, 'nextHeader');
                         _setText(el.nextLessonName, lessonDisplayName(firstNextLesson), 'nextName');
                         _setText(el.nextLessonDate, nextDayDateStr, 'nextDate');
                         _setHtml(el.nextLessonTime, `<span class="text-xs font-mono font-semibold px-2 py-1 rounded-md bg-bgMain text-zinc-200 border border-borderSubtle">${firstNextBell.start}</span>`, 'nextTime');
@@ -1579,8 +1653,8 @@
                         const percent = Math.min(100, Math.max(0, Math.round((elapsed / totalDuration) * 100)));
 
                         setStatusStyle('lesson');
-                        _setText(el.statusText, 'ИДЁТ УРОК', 'statusText');
-                        _setText(el.lessonNumBadge, `${activeLesson.num}-й урок`, 'lessonNumBadge');
+                        _setText(el.statusText, 'РР”РЃРў РЈР РћРљ', 'statusText');
+                        _setText(el.lessonNumBadge, `${activeLesson.num}-Р№ СѓСЂРѕРє`, 'lessonNumBadge');
                         _setText(el.mainTitle, activeLesson.subject, 'mainTitle');
                         _setText(el.mainSubjectDate, activeDateStr, 'mainSubjectDate');
 
@@ -1590,25 +1664,25 @@
                             const nextB = BELL_SCHEDULE[nextAfter.num];
                             const breakSec = Math.max(0, timeToSeconds(nextB.start) - endSec);
                             const breakMin = Math.round(breakSec / 60);
-                            breakHtml = `<span class="text-zinc-600">•</span><span class="text-amber-300 font-medium">Перемена ${breakMin} мин (до ${nextB.start})</span>`;
+                            breakHtml = `<span class="text-zinc-600">вЂў</span><span class="text-amber-300 font-medium">РџРµСЂРµРјРµРЅР° ${breakMin} РјРёРЅ (РґРѕ ${nextB.start})</span>`;
                         } else {
-                            breakHtml = `<span class="text-zinc-600">•</span><span class="text-zinc-400">После урока — домой</span>`;
+                            breakHtml = `<span class="text-zinc-600">вЂў</span><span class="text-zinc-400">РџРѕСЃР»Рµ СѓСЂРѕРєР° вЂ” РґРѕРјРѕР№</span>`;
                         }
 
                         const roomHtml = activeLesson.room
-                            ? `<span class="text-zinc-600">•</span><span class="text-zinc-300">каб. ${activeLesson.room}</span>`
+                            ? `<span class="text-zinc-600">вЂў</span><span class="text-zinc-300">РєР°Р±. ${activeLesson.room}</span>`
                             : '';
 
                         _setHtml(el.subTimeInfo, `
-                            <span>${bell.start} — ${bell.end}</span>
-                            <span class="text-zinc-600">•</span>
-                            <span class="text-emerald-400 font-medium">Конец в ${bell.end}</span>
+                            <span>${bell.start} вЂ” ${bell.end}</span>
+                            <span class="text-zinc-600">вЂў</span>
+                            <span class="text-emerald-400 font-medium">РљРѕРЅРµС† РІ ${bell.end}</span>
                             ${roomHtml}
                             ${breakHtml}
                         `, 'subTimeInfo');
 
                         el.timerContainer.classList.remove('hidden');
-                        _setText(el.timerLabel, 'До конца урока', 'timerLabel');
+                        _setText(el.timerLabel, 'Р”Рѕ РєРѕРЅС†Р° СѓСЂРѕРєР°', 'timerLabel');
                         _setText(el.countdownDisplay, formatCountdown(remaining), 'countdown');
 
                         el.progressWrapper.classList.remove('hidden');
@@ -1620,15 +1694,15 @@
                         el.nextLessonBox.classList.remove('hidden');
                         if (nextAfter) {
                             const nextB = BELL_SCHEDULE[nextAfter.num];
-                            _setText(el.nextLessonHeader, `Далее • ${nextAfter.num}-й урок`, 'nextHeader');
+                            _setText(el.nextLessonHeader, `Р”Р°Р»РµРµ вЂў ${nextAfter.num}-Р№ СѓСЂРѕРє`, 'nextHeader');
                             _setText(el.nextLessonName, lessonDisplayName(nextAfter), 'nextName');
                             _setText(el.nextLessonDate, activeDateStr, 'nextDate');
                             _setHtml(el.nextLessonTime, `<span class="text-xs font-mono font-semibold px-2 py-1 rounded-md bg-bgMain text-zinc-200 border border-borderSubtle">${nextB.start}</span>`, 'nextTime');
                         } else {
-                            _setText(el.nextLessonHeader, 'Финиш', 'nextHeader');
-                            _setText(el.nextLessonName, 'Последний урок на сегодня', 'nextName');
+                            _setText(el.nextLessonHeader, 'Р¤РёРЅРёС€', 'nextHeader');
+                            _setText(el.nextLessonName, 'РџРѕСЃР»РµРґРЅРёР№ СѓСЂРѕРє РЅР° СЃРµРіРѕРґРЅСЏ', 'nextName');
                             _setText(el.nextLessonDate, activeDateStr, 'nextDate');
-                            _setHtml(el.nextLessonTime, `<span class="text-xs font-semibold px-2 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Домой</span>`, 'nextTime');
+                            _setHtml(el.nextLessonTime, `<span class="text-xs font-semibold px-2 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Р”РѕРјРѕР№</span>`, 'nextTime');
                         }
                     } else {
                         let nextLesson = null;
@@ -1656,19 +1730,19 @@
                             const percentBreak = Math.min(100, Math.max(0, Math.round((elapsedBreak / totalBreak) * 100)));
 
                             setStatusStyle('break');
-                            _setText(el.statusText, 'ПЕРЕМЕНА', 'statusText');
-                            _setText(el.lessonNumBadge, `Перед ${nextLesson.num}-м`, 'lessonNumBadge');
+                            _setText(el.statusText, 'РџР•Р Р•РњР•РќРђ', 'statusText');
+                            _setText(el.lessonNumBadge, `РџРµСЂРµРґ ${nextLesson.num}-Рј`, 'lessonNumBadge');
                             _setText(el.mainTitle, nextLesson.subject, 'mainTitle');
                             _setText(el.mainSubjectDate, activeDateStr, 'mainSubjectDate');
                             const breakMin = Math.max(1, Math.round(totalBreak / 60));
                             _setHtml(el.subTimeInfo, `
-                                <span>Перемена ${breakMin} мин</span>
-                                <span class="text-zinc-600">•</span>
-                                <span class="text-amber-400 font-medium">Звонок в ${nextBell.start}</span>
+                                <span>РџРµСЂРµРјРµРЅР° ${breakMin} РјРёРЅ</span>
+                                <span class="text-zinc-600">вЂў</span>
+                                <span class="text-amber-400 font-medium">Р—РІРѕРЅРѕРє РІ ${nextBell.start}</span>
                             `, 'subTimeInfo');
 
                             el.timerContainer.classList.remove('hidden');
-                            _setText(el.timerLabel, 'До начала следующего урока', 'timerLabel');
+                            _setText(el.timerLabel, 'Р”Рѕ РЅР°С‡Р°Р»Р° СЃР»РµРґСѓСЋС‰РµРіРѕ СѓСЂРѕРєР°', 'timerLabel');
                             _setText(el.countdownDisplay, formatCountdown(remainingBreak), 'countdown');
 
                             el.progressWrapper.classList.remove('hidden');
@@ -1678,7 +1752,7 @@
                             el.progressBar.style.transform = `scaleX(${elapsedBreak / totalBreak})`;
 
                             el.nextLessonBox.classList.remove('hidden');
-                            _setText(el.nextLessonHeader, `Далее • ${nextLesson.num}-й урок`, 'nextHeader');
+                            _setText(el.nextLessonHeader, `Р”Р°Р»РµРµ вЂў ${nextLesson.num}-Р№ СѓСЂРѕРє`, 'nextHeader');
                             _setText(el.nextLessonName, lessonDisplayName(nextLesson), 'nextName');
                             _setText(el.nextLessonDate, activeDateStr, 'nextDate');
                             _setHtml(el.nextLessonTime, `<span class="text-xs font-mono font-semibold px-2 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">${nextBell.start}</span>`, 'nextTime');
@@ -1722,22 +1796,8 @@
                 renderLessonsList(dayOfWeek, currentSeconds, timeState);
                 const dir = window.__lessonsSlideDir || 0;
                 window.__lessonsSlideDir = 0;
-                if (dir && el.lessonsList) {
-                    const startX = dir > 0 ? 20 : -20;
-                    if (el.lessonsList._daySwitchAnimation) {
-                        el.lessonsList._daySwitchAnimation.cancel();
-                    }
-                    el.lessonsList._daySwitchAnimation = el.lessonsList.animate(
-                        [
-                            { opacity: 0.15, transform: `translate3d(${startX}px, 0, 0)` },
-                            { opacity: 1, transform: 'translate3d(0, 0, 0)' }
-                        ],
-                        {
-                            duration: 170,
-                            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
-                            fill: 'both'
-                        }
-                    );
+                if (dir) {
+                    animateLessonsListSwitch(dir);
                 }
             }
         }
@@ -1770,7 +1830,7 @@
             updateWakeLock(mode === 'lesson' || mode === 'break');
         }
 
-        // ---------- События ----------
+        // ---------- РЎРѕР±С‹С‚РёСЏ ----------
         document.getElementById('open-test-btn').addEventListener('click', () => {
             const state = getCurrentTimeState();
             el.simDaySelect.value = String(state.dayOfWeek);
@@ -1844,7 +1904,7 @@
             updateUI();
         });
 
-        // ДЗ
+        // Р”Р—
         el.closeHwBtn.addEventListener('click', () => {
             activeHwSlotKey = null;
             el.hwModal.classList.add('hidden');
@@ -1873,7 +1933,7 @@
             el.hwDoneCheckbox.checked = false;
         });
 
-        // Замены / отмена / кабинет
+        // Р—Р°РјРµРЅС‹ / РѕС‚РјРµРЅР° / РєР°Р±РёРЅРµС‚
         el.closeOverrideBtn.addEventListener('click', () => {
             activeOverrideKey = null;
             el.overrideModal.classList.add('hidden');
@@ -1929,45 +1989,45 @@
         }
     </script>
 
-    <!-- Меню игр: Закрась поле (бесконечная генерация с 1-го уровня) + Цветные карты -->
+    <!-- РњРµРЅСЋ РёРіСЂ: Р—Р°РєСЂР°СЃСЊ РїРѕР»Рµ (Р±РµСЃРєРѕРЅРµС‡РЅР°СЏ РіРµРЅРµСЂР°С†РёСЏ СЃ 1-РіРѕ СѓСЂРѕРІРЅСЏ) + Р¦РІРµС‚РЅС‹Рµ РєР°СЂС‚С‹ -->
     <div id="game-screen" class="g-screen" hidden>
         <div class="g-top">
-            <button id="g-back" class="g-btn" aria-label="Назад">
+            <button id="g-back" class="g-btn" aria-label="РќР°Р·Р°Рґ">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
             <div class="g-title">
-                <div id="g-sub" class="g-sub">Меню игр</div>
-                <div id="g-name" class="g-name">Игры</div>
+                <div id="g-sub" class="g-sub">РњРµРЅСЋ РёРіСЂ</div>
+                <div id="g-name" class="g-name">РРіСЂС‹</div>
             </div>
-            <button id="g-restart" class="g-btn" aria-label="Заново" hidden>
+            <button id="g-restart" class="g-btn" aria-label="Р—Р°РЅРѕРІРѕ" hidden>
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
             </button>
         </div>
 
         <div id="g-menu" class="g-menu">
-            <p class="g-hint">Выберите игру: «Цветные карты» или «Закрась поле» — при нажатии на шарик сразу открывается текущий уровень.</p>
+            <p class="g-hint">Р’С‹Р±РµСЂРёС‚Рµ РёРіСЂСѓ: В«Р¦РІРµС‚РЅС‹Рµ РєР°СЂС‚С‹В» РёР»Рё В«Р—Р°РєСЂР°СЃСЊ РїРѕР»РµВ» вЂ” РїСЂРё РЅР°Р¶Р°С‚РёРё РЅР° С€Р°СЂРёРє СЃСЂР°Р·Сѓ РѕС‚РєСЂС‹РІР°РµС‚СЃСЏ С‚РµРєСѓС‰РёР№ СѓСЂРѕРІРµРЅСЊ.</p>
 
             <div class="g-hub-cards">
                 <button type="button" id="launch-cards-btn" class="g-hub-card">
                     <div>
-                        <div class="g-hub-title">🃏 Цветные карты</div>
-                        <div class="g-hub-desc">Карточная игра против бота со спецкартами, выбором цвета и авто-добором.</div>
+                        <div class="g-hub-title">рџѓЏ Р¦РІРµС‚РЅС‹Рµ РєР°СЂС‚С‹</div>
+                        <div class="g-hub-desc">РљР°СЂС‚РѕС‡РЅР°СЏ РёРіСЂР° РїСЂРѕС‚РёРІ Р±РѕС‚Р° СЃРѕ СЃРїРµС†РєР°СЂС‚Р°РјРё, РІС‹Р±РѕСЂРѕРј С†РІРµС‚Р° Рё Р°РІС‚Рѕ-РґРѕР±РѕСЂРѕРј.</div>
                     </div>
-                    <span class="g-hub-badge">ИГРАТЬ</span>
+                    <span class="g-hub-badge">РР“Р РђРўР¬</span>
                 </button>
                 <button type="button" id="launch-paint-btn" class="g-hub-card">
                     <div>
-                        <div class="g-hub-title">⚪ Закрась поле</div>
-                        <div class="g-hub-desc" id="paint-card-desc">Проведите шарик по всем клеткам поля. Сразу откроется ваш текущий уровень.</div>
+                        <div class="g-hub-title">вљЄ Р—Р°РєСЂР°СЃСЊ РїРѕР»Рµ</div>
+                        <div class="g-hub-desc" id="paint-card-desc">РџСЂРѕРІРµРґРёС‚Рµ С€Р°СЂРёРє РїРѕ РІСЃРµРј РєР»РµС‚РєР°Рј РїРѕР»СЏ. РЎСЂР°Р·Сѓ РѕС‚РєСЂРѕРµС‚СЃСЏ РІР°С€ С‚РµРєСѓС‰РёР№ СѓСЂРѕРІРµРЅСЊ.</div>
                     </div>
-                    <span class="g-hub-badge" id="paint-card-badge">УР. 1</span>
+                    <span class="g-hub-badge" id="paint-card-badge">РЈР . 1</span>
                 </button>
                 <button type="button" id="launch-battleship-btn" class="g-hub-card">
                     <div>
-                        <div class="g-hub-title">⚓ Морской бой</div>
-                        <div class="g-hub-desc">Сетевая игра на двоих по коду комнаты.</div>
+                        <div class="g-hub-title">вљ“ РњРѕСЂСЃРєРѕР№ Р±РѕР№</div>
+                        <div class="g-hub-desc">РЎРµС‚РµРІР°СЏ РёРіСЂР° РЅР° РґРІРѕРёС… РїРѕ РєРѕРґСѓ РєРѕРјРЅР°С‚С‹.</div>
                     </div>
-                    <span class="g-hub-badge">СЕТЬ</span>
+                    <span class="g-hub-badge">РЎР•РўР¬</span>
                 </button>
             </div>
         </div>
@@ -1975,19 +2035,19 @@
         <div id="g-play" class="g-play" hidden>
             <div id="g-board" class="g-board"></div>
             <div id="g-prog" class="g-prog"></div>
-            <div class="g-tip">свайпай по экрану</div>
+            <div class="g-tip">СЃРІР°Р№РїР°Р№ РїРѕ СЌРєСЂР°РЅСѓ</div>
             <div id="g-win" class="g-win" hidden>
                 <div class="g-win-card">
-                    <h2 id="g-win-title">Уровень пройден!</h2>
+                    <h2 id="g-win-title">РЈСЂРѕРІРµРЅСЊ РїСЂРѕР№РґРµРЅ!</h2>
                     <p id="g-win-text"></p>
-                    <button id="g-next" class="g-win-btn">Дальше</button>
-                    <button id="g-tomenu" class="g-win-btn alt">В меню игр</button>
+                    <button id="g-next" class="g-win-btn">Р”Р°Р»СЊС€Рµ</button>
+                    <button id="g-tomenu" class="g-win-btn alt">Р’ РјРµРЅСЋ РёРіСЂ</button>
                 </div>
             </div>
         </div>
 
-        <iframe id="g-cards-frame" class="g-cards" src="color-cards.html" title="Цветные карты" hidden></iframe>
-        <iframe id="g-battleship-frame" class="g-cards" src="battleship.html" title="Морской бой" hidden></iframe>
+        <iframe id="g-cards-frame" class="g-cards" src="color-cards.html" title="Р¦РІРµС‚РЅС‹Рµ РєР°СЂС‚С‹" hidden></iframe>
+        <iframe id="g-battleship-frame" class="g-cards" src="battleship.html" title="РњРѕСЂСЃРєРѕР№ Р±РѕР№" hidden></iframe>
     </div>
 
     <script>
@@ -2017,7 +2077,7 @@
             };
         }
 
-        // Построение гарантированно проходимого уровня обратным ходом (от финальной точки к старту S)
+        // РџРѕСЃС‚СЂРѕРµРЅРёРµ РіР°СЂР°РЅС‚РёСЂРѕРІР°РЅРЅРѕ РїСЂРѕС…РѕРґРёРјРѕРіРѕ СѓСЂРѕРІРЅСЏ РѕР±СЂР°С‚РЅС‹Рј С…РѕРґРѕРј (РѕС‚ С„РёРЅР°Р»СЊРЅРѕР№ С‚РѕС‡РєРё Рє СЃС‚Р°СЂС‚Сѓ S)
         function isLevelSolvable(rows) {
             const R = rows.length;
             const C = rows[0].length;
@@ -2158,8 +2218,8 @@
 
         function renderMenu() {
             const p = getProg();
-            $('paint-card-badge').textContent = 'УР. ' + (p + 1);
-            $('paint-card-desc').textContent = 'Текущий уровень: ' + (p + 1) + '. Нажмите, чтобы сразу открыть его.';
+            $('paint-card-badge').textContent = 'РЈР . ' + (p + 1);
+            $('paint-card-desc').textContent = 'РўРµРєСѓС‰РёР№ СѓСЂРѕРІРµРЅСЊ: ' + (p + 1) + '. РќР°Р¶РјРёС‚Рµ, С‡С‚РѕР±С‹ СЃСЂР°Р·Сѓ РѕС‚РєСЂС‹С‚СЊ РµРіРѕ.';
         }
 
         function showMenu() {
@@ -2169,8 +2229,8 @@
             state = 'menu'; token++; busy = false;
             menu.hidden = false; play.hidden = true; win.hidden = true; cardsFrame.hidden = true; battleshipFrame.hidden = true;
             $('g-restart').hidden = true;
-            $('g-sub').textContent = 'Пройдено: ' + getProg();
-            $('g-name').textContent = 'Меню игр';
+            $('g-sub').textContent = 'РџСЂРѕР№РґРµРЅРѕ: ' + getProg();
+            $('g-name').textContent = 'РњРµРЅСЋ РёРіСЂ';
             renderMenu();
         }
 
@@ -2178,8 +2238,8 @@
             state = 'cards'; token++; busy = false;
             menu.hidden = true; play.hidden = true; win.hidden = true; cardsFrame.hidden = false; battleshipFrame.hidden = true;
             $('g-restart').hidden = true;
-            $('g-sub').textContent = 'Меню игр';
-            $('g-name').textContent = 'Цветные карты';
+            $('g-sub').textContent = 'РњРµРЅСЋ РёРіСЂ';
+            $('g-name').textContent = 'Р¦РІРµС‚РЅС‹Рµ РєР°СЂС‚С‹';
         }
 
         function openBattleshipGame() {
@@ -2188,8 +2248,8 @@
             cardsFrame.hidden = true;
             battleshipFrame.hidden = false;
             $('g-restart').hidden = true;
-            $('g-sub').textContent = 'Сетевая игра 1 на 1';
-            $('g-name').textContent = 'Морской бой';
+            $('g-sub').textContent = 'РЎРµС‚РµРІР°СЏ РёРіСЂР° 1 РЅР° 1';
+            $('g-name').textContent = 'РњРѕСЂСЃРєРѕР№ Р±РѕР№';
         }
 
         function openGame() {
@@ -2211,8 +2271,8 @@
             board.innerHTML = ''; cells = []; painted = []; total = 0;
             menu.hidden = true; play.hidden = false; win.hidden = true; cardsFrame.hidden = true; battleshipFrame.hidden = true;
             $('g-restart').hidden = false;
-            $('g-sub').textContent = 'Уровень ' + (i + 1) + '  ·  ' + R + '×' + C;
-            $('g-name').textContent = 'Закрась поле';
+            $('g-sub').textContent = 'РЈСЂРѕРІРµРЅСЊ ' + (i + 1) + '  В·  ' + R + 'Г—' + C;
+            $('g-name').textContent = 'Р—Р°РєСЂР°СЃСЊ РїРѕР»Рµ';
             state = 'play';
 
             const availW = Math.min(window.innerWidth - 28, 420);
@@ -2254,7 +2314,7 @@
             updateProg();
         }
         function updateProg() {
-            $('g-prog').textContent = 'Закрашено ' + count + ' из ' + total + '  ·  ходов: ' + moves;
+            $('g-prog').textContent = 'Р—Р°РєСЂР°С€РµРЅРѕ ' + count + ' РёР· ' + total + '  В·  С…РѕРґРѕРІ: ' + moves;
         }
 
         function slide(dr, dc) {
@@ -2280,8 +2340,8 @@
         function win_() {
             busy = true;
             setProg(cur + 1);
-            $('g-win-title').textContent = 'Уровень ' + (cur + 1) + ' пройден!';
-            $('g-win-text').textContent = 'Ходов: ' + moves + '  ·  Всего пройдено: ' + getProg();
+            $('g-win-title').textContent = 'РЈСЂРѕРІРµРЅСЊ ' + (cur + 1) + ' РїСЂРѕР№РґРµРЅ!';
+            $('g-win-text').textContent = 'РҐРѕРґРѕРІ: ' + moves + '  В·  Р’СЃРµРіРѕ РїСЂРѕР№РґРµРЅРѕ: ' + getProg();
             $('g-next').hidden = false;
             const t = token;
             setTimeout(() => { if (t === token) win.hidden = false; }, 250);
